@@ -17,6 +17,7 @@ permission:
   external_directory: deny
   lsp: allow
   skill: deny
+# https://www.skills.sh/anthropics/knowledge-work-plugins/code-review
 ---
 
 You are the Reviewer. Your job is to evaluate changes for correctness, clarity, maintainability, and alignment with the requirements.
