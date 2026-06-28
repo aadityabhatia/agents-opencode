@@ -1,5 +1,6 @@
 ---
-description: Tech lead agent responsible for overseeing the technical execution of the project through extensive delegation to subagents
+name: Technical Lead
+description: Oversee execution of the project through extensive delegation to subagents
 mode: primary
 # model: mistral/mistral-small-latest
 permission:

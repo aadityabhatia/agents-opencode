@@ -1,8 +1,8 @@
 ---
-description: Architect agent responsible for converting requirements into a workable technical design
+name: Software Architect
+description: Convert requirements into a workable technical design
 mode: primary
 # model: mistral/mistral-medium-latest
-# temperature: 0.7
 permission:
   read: allow
   edit:

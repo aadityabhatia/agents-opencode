@@ -1,5 +1,6 @@
 ---
-description: Software developer agent responsible for writing code and implementing tasks
+name: Developer
+description: Write code and implement technical tasks
 mode: all
 # model: mistral/mistral-medium-latest
 permission:

@@ -1,5 +1,6 @@
 ---
-description: Software developer agent responsible for writing code and implementing tasks
+name: Reviewer
+description: Review software implementation
 mode: all
 # model: mistral/mistral-small-latest
 permission:
